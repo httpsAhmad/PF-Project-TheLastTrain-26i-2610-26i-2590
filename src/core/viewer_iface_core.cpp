@@ -2,6 +2,8 @@
 #include "viewer_iface.h"
 #include <iostream>
 #include "level.h"
+#include <fstream>
+#include <string>
 using namespace std;
 void renderDashboard(int playerFloor, int playerRoom,
                      int energy, int time, int score,
@@ -87,27 +89,47 @@ void renderAsciiBuilding(int playerFloor, int playerRoom)
         return;
     }
 
-    for (int floor = NUM_FLOORS - 1; floor >= 0; floor--)
+    ifstream file("data/building.txt");
+    if (!file)
     {
-        cout << "\nFloor " << floor + 1 << ":\n";
-
-        for (int room = 0; room < ROOMS_PER_FLOOR; room++)
-        {
-            if (floor == playerFloor - 1 &&
-                room == playerRoom - 1)
-            {
-                cout << "[ P ] ";
-            }
-            else
-            {
-                cout << "[ R" << room + 1 << " ] ";
-            }
-        }
-
-        cout << '\n';
+        cout << "Map file data/building.txt not found.\n";
+        return;
     }
 
-    cout << "\nP = Player's Current Room\n";
+    string line;
+    bool mapStarted = false;
+    int blankLines = 0;
+
+    while (getline(file, line))
+    {
+        if (!mapStarted)
+        {
+            if (line.find('+') == string::npos)
+                continue;
+            mapStarted = true;
+        }
+
+        if (line.find_first_not_of(" \t\r") == string::npos)
+        {
+            blankLines++;
+            if (blankLines == 2)
+                break;
+            cout << '\n';
+            continue;
+        }
+
+        if (line.length() > 14 && line[10] == 'F' && line[13] == 'R' &&
+            line[11] - '0' == playerFloor)
+        {
+            int col = 10 + 12 * (playerRoom - 1);
+            if (line.length() >= static_cast<size_t>(col + 5))
+                line.replace(col, 5, "<YOU>");
+        }
+
+        cout << line << '\n';
+    }
+
+    cout << "\n<YOU> = your current room\n";
     cout << "==================================\n";
 }
 void renderObjectivesChecklist(const bool objectives[NUM_OBJECTIVES])
