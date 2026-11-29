@@ -48,14 +48,14 @@ out/game_summary_win.txt, out/game_summary_loss.txt	Saved copies of the summary 
 out/run_win.txt, out/run_win2.txt, out/run_loss.txt	Full console output of the sample runs
 Important note on starting Time
 
-The brief specifies Time = 50. From F1-R1, the mission cannot be completed with 50 Time: the minimum starting Time for a winning route is 76 (Time 75 fails). The minimum starting Energy is 74 when Time is 100. For the winning demo run, set INITIAL_TIME: 80 in data/initial-state.txt. The default of 50 is used for the loss run: the same test_win.txt route run with INITIAL_TIME: 50 ends in defeat.
+The brief specifies Time = 50. From F1-R1, the mission cannot be completed with 50 Time: the minimum starting Time for a winning route is 77 (Time 76 fails, tested with Energy 100). The minimum starting Energy is 99 when Time is 80 (Energy 98 fails). For the winning demo run, set INITIAL_TIME: 80 in data/initial-state.txt. The default of 50 is used for the loss run: the same test_win.txt route run with INITIAL_TIME: 50 ends in defeat.
 
 Winning-route metrics (start at F1-R1, Energy 100):
 
 Metric	Value
 Maximum score	520
-Minimum starting Time	76
-Minimum starting Energy (Time 100)	74
+Minimum starting Time      77
+Minimum starting Energy (Time 80) 99
 Commands in the route	62
 
 Route summary: Master Key (F1-R2) -> stairs to F3: clue 4 and Fuse, install Fuse at F3-R4, take Lift Pass -> Energy Pack at F1-R4 -> Lift 2 to F4-R3: clue 2 -> Cat Carrier at F5-R3 -> back to F3-R3, secure Cat -> Toolkit (F2-R3) and Observation Token (F5-R4) -> Medical Kit at F4-R2, rescue Passenger -> clue 7 at F5-R1, unlock 427 -> reach F5-R2 to board.

@@ -4,8 +4,8 @@
 
 Mission Result: VICTORY
 Final Score: 520
-Remaining Energy: 3
-Remaining Time: 5
+Remaining Energy: 2
+Remaining Time: 4
 
 OBJECTIVES
 ------------------------------------

@@ -4473,8 +4473,8 @@ Enter command: Cabinet unlocked! Train Key obtained. +40 points.
           THE LAST TRAIN
 ====================================
 Player Location : Floor 5, Room 1
-Energy          : 5/100
-Time            : 6/100
+Energy          : 4/100
+Time            : 5/100
 Score           : 320
 Emergency Trips : 0
 

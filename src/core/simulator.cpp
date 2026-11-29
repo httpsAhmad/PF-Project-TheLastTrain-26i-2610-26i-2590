@@ -733,6 +733,12 @@ void runSimulation(int &playerFloor, int &playerRoom,
             {
                 cout << "Cabinet could not be unlocked.\n";
             }
+            else
+            {
+                applyResourceDelta(energy, time,
+                                   COST_ITEM_USE_ENERGY,
+                                   COST_ITEM_USE_TIME);
+            }
         }
         else if (command == "save")
         {
