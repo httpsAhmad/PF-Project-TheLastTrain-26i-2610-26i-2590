@@ -1,0 +1,2107 @@
+===========================================
+ THE LAST TRAIN - SIMULATION INITIALIZED   
+===========================================
+
+====================================
+       THE LAST TRAIN
+====================================
+Mission started. Good luck!
+Type 'help' to see available commands.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 1, Room 1
+Energy          : 100/100
+Time            : 50/100
+Score           : 0
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+Inventory is empty.
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ P ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 1 | Room: 1
+No entities in this room.
+
+========== OBJECTIVES ==========
+[ ] Collect Master Key
+[ ] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[ ] Collect Fuse
+[ ] Install Fuse
+[ ] Collect Lift Pass
+[ ] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 1, Room 2
+Energy          : 97/100
+Time            : 48/100
+Score           : 0
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+Inventory is empty.
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ P ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 1 | Room: 2
+Entities in this room:
+- Master Key (<)
+
+========== OBJECTIVES ==========
+[ ] Collect Master Key
+[ ] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[ ] Collect Fuse
+[ ] Install Fuse
+[ ] Collect Lift Pass
+[ ] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Master Key collected successfully.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 1, Room 2
+Energy          : 96/100
+Time            : 47/100
+Score           : 10
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ P ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 1 | Room: 2
+No entities in this room.
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[ ] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[ ] Collect Fuse
+[ ] Install Fuse
+[ ] Collect Lift Pass
+[ ] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 1, Room 1
+Energy          : 93/100
+Time            : 45/100
+Score           : 10
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ P ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 1 | Room: 1
+No entities in this room.
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[ ] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[ ] Collect Fuse
+[ ] Install Fuse
+[ ] Collect Lift Pass
+[ ] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 2, Room 1
+Energy          : 91/100
+Time            : 44/100
+Score           : 10
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ P ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 2 | Room: 1
+No entities in this room.
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[ ] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[ ] Collect Fuse
+[ ] Install Fuse
+[ ] Collect Lift Pass
+[ ] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 3, Room 1
+Energy          : 89/100
+Time            : 43/100
+Score           : 10
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ P ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 3 | Room: 1
+No entities in this room.
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[ ] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[ ] Collect Fuse
+[ ] Install Fuse
+[ ] Collect Lift Pass
+[ ] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 3, Room 2
+Energy          : 87/100
+Time            : 42/100
+Score           : 10
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ P ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 3 | Room: 2
+Entities in this room:
+- Clue 4 (4)
+- Fuse (*)
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[ ] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[ ] Collect Fuse
+[ ] Install Fuse
+[ ] Collect Lift Pass
+[ ] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: New clue discovered! +10 points.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 3, Room 2
+Energy          : 86/100
+Time            : 41/100
+Score           : 20
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ P ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 3 | Room: 2
+Entities in this room:
+- Clue 4 (4)
+- Fuse (*)
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[ ] Collect Fuse
+[ ] Install Fuse
+[ ] Collect Lift Pass
+[ ] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Fuse collected successfully.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 3, Room 2
+Energy          : 85/100
+Time            : 40/100
+Score           : 20
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Fuse (*)
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ P ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 3 | Room: 2
+Entities in this room:
+- Clue 4 (4)
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[ ] Install Fuse
+[ ] Collect Lift Pass
+[ ] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 3, Room 3
+Energy          : 82/100
+Time            : 38/100
+Score           : 20
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Fuse (*)
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ P ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 3 | Room: 3
+Entities in this room:
+- Cat (~)
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[ ] Install Fuse
+[ ] Collect Lift Pass
+[ ] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 3, Room 4
+Energy          : 80/100
+Time            : 37/100
+Score           : 20
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Fuse (*)
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ P ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 3 | Room: 4
+Entities in this room:
+- Control Panel (;)
+- Lift Pass (()
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[ ] Install Fuse
+[ ] Collect Lift Pass
+[ ] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Fuse installed successfully. Lift 2 is now operational.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 3, Room 4
+Energy          : 79/100
+Time            : 36/100
+Score           : 40
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ P ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 3 | Room: 4
+Entities in this room:
+- Control Panel (;)
+- Lift Pass (()
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[ ] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Lift Pass collected successfully.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 3, Room 4
+Energy          : 78/100
+Time            : 35/100
+Score           : 60
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ P ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 3 | Room: 4
+Entities in this room:
+- Control Panel (;)
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 3, Room 3
+Energy          : 76/100
+Time            : 34/100
+Score           : 60
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ P ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 3 | Room: 3
+Entities in this room:
+- Cat (~)
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 3, Room 2
+Energy          : 73/100
+Time            : 32/100
+Score           : 60
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ P ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 3 | Room: 2
+Entities in this room:
+- Clue 4 (4)
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 3, Room 1
+Energy          : 71/100
+Time            : 31/100
+Score           : 60
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ P ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 3 | Room: 1
+No entities in this room.
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 2, Room 1
+Energy          : 69/100
+Time            : 30/100
+Score           : 60
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ P ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 2 | Room: 1
+No entities in this room.
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 2, Room 2
+Energy          : 67/100
+Time            : 29/100
+Score           : 60
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ P ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 2 | Room: 2
+No entities in this room.
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 1, Room 3
+Energy          : 63/100
+Time            : 26/100
+Score           : 60
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ P ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 1 | Room: 3
+No entities in this room.
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 1, Room 4
+Energy          : 61/100
+Time            : 25/100
+Score           : 60
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ P ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 1 | Room: 4
+Entities in this room:
+- Energy Pack ())
+- Energy Pack ())
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Energy Pack collected successfully.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 1, Room 4
+Energy          : 85/100
+Time            : 24/100
+Score           : 60
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ P ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 1 | Room: 4
+Entities in this room:
+- Energy Pack ())
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 1, Room 3
+Energy          : 83/100
+Time            : 23/100
+Score           : 60
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ P ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 1 | Room: 3
+No entities in this room.
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 2, Room 3
+Energy          : 79/100
+Time            : 20/100
+Score           : 60
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ P ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 2 | Room: 3
+Entities in this room:
+- Emergency Toolkit (\)
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 2, Room 4
+Energy          : 77/100
+Time            : 19/100
+Score           : 60
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ P ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 2 | Room: 4
+No entities in this room.
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 4, Room 4
+Energy          : 73/100
+Time            : 16/100
+Score           : 60
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ P ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 4 | Room: 4
+No entities in this room.
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 4, Room 3
+Energy          : 71/100
+Time            : 15/100
+Score           : 60
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ P ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 4 | Room: 3
+Entities in this room:
+- Clue 2 (2)
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[ ] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: New clue discovered! +10 points.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 4, Room 3
+Energy          : 70/100
+Time            : 14/100
+Score           : 70
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ P ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 4 | Room: 3
+Entities in this room:
+- Clue 2 (2)
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[X] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 4, Room 4
+Energy          : 68/100
+Time            : 13/100
+Score           : 70
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ P ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 4 | Room: 4
+No entities in this room.
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[X] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 5, Room 4
+Energy          : 64/100
+Time            : 10/100
+Score           : 70
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ P ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 5 | Room: 4
+Entities in this room:
+- Observation Token (&)
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[X] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 5, Room 3
+Energy          : 61/100
+Time            : 8/100
+Score           : 70
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ P ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 5 | Room: 3
+Entities in this room:
+- Cat Carrier (@)
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[X] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[ ] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Cat Carrier collected successfully.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 5, Room 3
+Energy          : 60/100
+Time            : 7/100
+Score           : 70
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+3. Cat Carrier (@)
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ P ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 5 | Room: 3
+No entities in this room.
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[X] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[X] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 5, Room 4
+Energy          : 57/100
+Time            : 5/100
+Score           : 70
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+3. Cat Carrier (@)
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ P ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 5 | Room: 4
+Entities in this room:
+- Observation Token (&)
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[X] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[X] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 2, Room 4
+Energy          : 53/100
+Time            : 2/100
+Score           : 70
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+3. Cat Carrier (@)
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ R3 ] [ P ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 2 | Room: 4
+No entities in this room.
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[X] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[X] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+------------------------------------
+
+====================================
+          THE LAST TRAIN
+====================================
+Player Location : Floor 2, Room 3
+Energy          : 51/100
+Time            : 1/100
+Score           : 70
+Emergency Trips : 0
+
+---------- INVENTORY ----------
+1. Master Key (<)
+2. Lift Pass (()
+3. Cat Carrier (@)
+====================================
+
+========== BUILDING MAP ==========
+
+Floor 5:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 4:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 3:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+Floor 2:
+[ R1 ] [ R2 ] [ P ] [ R4 ] 
+
+Floor 1:
+[ R1 ] [ R2 ] [ R3 ] [ R4 ] 
+
+P = Player's Current Room
+==================================
+
+---------- ROOM DETAILS ----------
+Floor: 2 | Room: 3
+Entities in this room:
+- Emergency Toolkit (\)
+
+========== OBJECTIVES ==========
+[X] Collect Master Key
+[X] Find Clue 4
+[X] Find Clue 2
+[ ] Find Clue 7
+[ ] Unlock Cabinet
+[ ] Collect Train Key
+[X] Collect Fuse
+[X] Install Fuse
+[X] Collect Lift Pass
+[X] Activate Lift 2
+[ ] Rescue Passenger
+[X] Collect Cat Carrier
+[ ] Secure Cat
+[ ] Prepare Train
+[ ] Win Mission
+[ ] Mission Failed
+================================
+
+Enter command: Movement successful.
+
+MISSION FAILED! Energy or time exhausted.
+
+Final score: 70
+Game summary saved to ./out/game_summary.txt

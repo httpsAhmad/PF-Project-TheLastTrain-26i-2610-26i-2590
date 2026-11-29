@@ -1,0 +1,31 @@
+====================================
+       THE LAST TRAIN REPORT
+====================================
+
+Mission Result: FAILURE
+Final Score: 70
+Remaining Energy: 47
+Remaining Time: 0
+
+OBJECTIVES
+------------------------------------
+Master Key Collected: Completed
+Clue 4 Found: Completed
+Clue 2 Found: Completed
+Clue 7 Found: Not Completed
+Cabinet Unlocked: Not Completed
+Train Key Collected: Not Completed
+Fuse Collected: Completed
+Fuse Installed: Completed
+Lift Pass Collected: Completed
+Lift 2 Activated: Completed
+Passenger Rescued: Not Completed
+Cat Carrier Collected: Completed
+Cat Secured: Not Completed
+Train Prepared: Not Completed
+Mission Won: Not Completed
+Mission Failed: Completed
+
+====================================
+           END OF REPORT
+====================================
