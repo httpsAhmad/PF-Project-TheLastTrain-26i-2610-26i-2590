@@ -26,7 +26,7 @@ Commands
 Command	Effect
 help	List commands (free)
 status	Dashboard: position, Energy, Time, Score, inventory, emergency trips (free)
-map	ASCII building, Floor 5 on top, [ P ] is the player (free)
+ASCII building from building.txt, <YOU> marks the player's room (free)
 objectives	Objective checklist (free)
 move <floor> <room>	Move to a directly connected room (door, window, stairs, lift)
 inspect	Search the room (reveals clue digits)

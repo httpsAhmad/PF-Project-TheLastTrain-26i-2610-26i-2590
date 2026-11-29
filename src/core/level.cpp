@@ -129,6 +129,12 @@ bool loadBuildingMap(const char *filename,
             }
         }
     }
+    if (!validateStartingRoom(1, 1, horizontalConn))
+    {
+        cout << "Error: Starting room has no reachable rooms." << endl;
+        return false;
+    }
+
     return true;
 }
 bool loadInitialState(const char *filename,
