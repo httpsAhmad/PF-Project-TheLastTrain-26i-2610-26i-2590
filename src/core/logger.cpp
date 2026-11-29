@@ -12,8 +12,8 @@ bool saveGameStateToFile(const char *filename,
 {
     if (filename == nullptr || inventoryCount < 0 ||
         inventoryCount > MAX_INVENTORY_CAPACITY ||
-        playerFloor < 0 || playerFloor >= NUM_FLOORS ||
-        playerRoom < 0 || playerRoom >= ROOMS_PER_FLOOR ||
+        playerFloor < 1 || playerFloor > NUM_FLOORS ||
+        playerRoom < 1 || playerRoom > ROOMS_PER_FLOOR ||
         energy < 0 || energy > MAX_ENERGY ||
         time < 0 || time > MAX_TIME ||
         score < 0 || emergencyTripsLeft < 0 || emergencyTripsLeft > 3)
@@ -99,8 +99,8 @@ bool loadGameStateFromFile(const char *filename,
     int tempScore, tempInventoryCount, tempEmergencyTrips;
     file >> tempFloor >> tempRoom >> tempEnergy >> tempTime >> tempScore >> tempInventoryCount >> tempEmergencyTrips;
     if (!file ||
-        tempFloor < 0 || tempFloor >= NUM_FLOORS ||
-        tempRoom < 0 || tempRoom >= ROOMS_PER_FLOOR ||
+        tempFloor < 1 || tempFloor > NUM_FLOORS ||
+        tempRoom < 1 || tempRoom > ROOMS_PER_FLOOR ||
         tempEnergy < 0 || tempEnergy > MAX_ENERGY ||
         tempTime < 0 || tempTime > MAX_TIME ||
         tempScore < 0 ||

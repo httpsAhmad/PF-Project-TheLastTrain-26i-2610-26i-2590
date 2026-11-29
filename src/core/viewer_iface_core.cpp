@@ -87,7 +87,7 @@ void renderAsciiBuilding(int playerFloor, int playerRoom)
         return;
     }
 
-    for (int floor = 0; floor < NUM_FLOORS; floor++)
+    for (int floor = NUM_FLOORS - 1; floor >= 0; floor--)
     {
         cout << "\nFloor " << floor + 1 << ":\n";
 
